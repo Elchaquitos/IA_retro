@@ -1,0 +1,18 @@
+﻿<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>IA space</title>
+  <style>
+    body { margin: 0; background: #000; display: flex; justify-content: center; }
+  </style>
+  <script src="https://cjrtnc.leaningtech.com/5.0/loader.js"></script>
+</head>
+<body>
+  <script type="module">
+    await cheerpjInit();
+    cheerpjCreateDisplay(640, 800);
+    await cheerpjRunMain("IA_retro", "/app/IA_retro.jar");
+  </script>
+</body>
+</html>
