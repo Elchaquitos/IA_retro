@@ -12,7 +12,8 @@
   <script type="module">
     await cheerpjInit();
     cheerpjCreateDisplay(640, 800);
-    await cheerpjRunMain("IA_retro", "/app/IA_retro.jar");
+    const carpeta = location.pathname.replace(/[^/]*$/, "");
+await cheerpjRunMain("IA_retro", "/app" + carpeta + "IA_retro.jar");
   </script>
 </body>
 </html>
